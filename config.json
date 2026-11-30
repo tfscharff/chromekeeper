@@ -1,0 +1,18 @@
+{
+  "chrome": {
+    "exePath": "",
+    "arguments": "",
+    "windowTitleSuffix": "Google Chrome"
+  },
+  "keeper": {
+    "pollIntervalSeconds": 5,
+    "extensionCheckSeconds": 30,
+    "maxStarts": 5,
+    "startWindowMinutes": 5,
+    "claudeHostPattern": "Claude-NativeHost"
+  },
+  "logging": {
+    "directory": "%LOCALAPPDATA%\\chromekeeper",
+    "maxSizeMB": 1
+  }
+}

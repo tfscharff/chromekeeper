@@ -1,0 +1,16 @@
+# OS / editor
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Test output
+testResults.xml
+coverage.xml
+
+# Claude Code local settings
+.claude/settings.local.json
